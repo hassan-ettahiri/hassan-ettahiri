@@ -1,49 +1,14 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
-  <img src="assets/map-light.svg" width="100%" alt="Hassan Ettahiri, software engineer, drawn as a metro map. Systems, web, desktop, screens and objects are the lines. They meet at sockets, SQL, React and Docker.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hassan-dark.svg">
+  <img src="assets/hassan-light.svg" width="100%" alt="Salam, I’m Hassan. I make things that take a small weight off someone’s day. Beside the words, a portrait of Hassan Ettahiri drawn with one spiral line.">
 </picture>
 
-The red line is where I learned how things really work: C and Unix. From there the map grew into web platforms and desktop apps. I still change lines often, because most good answers are at the stations where two of them meet.
+My full name is **Hassan Ettahiri**, and I am a software engineer. That is the short answer.
 
-### Plan a trip
+The longer one is that I am curious. I have never been happy with “it just works”. I want to know why it works, so I take things apart, and I usually learn the most from putting them back together.
 
-Pick where you are starting from, and I will show you the stops I make.
+What I like making best is quiet and useful: something for the shopkeeper counting the till at the end of the day, the teacher preparing tomorrow’s lesson, or the person who still keeps every debt in a paper notebook. If they stop thinking about the tool and get home a little earlier, I did it right.
 
-<details open>
-<summary><strong>From an idea to something people can open</strong></summary>
-<br>
+The portrait above is a single line. It starts at the centre and keeps going around until there is a person. That is more or less how I work too.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/trip-idea-dark.svg">
-  <img src="assets/trip-idea-light.svg" width="100%" alt="SQL: decide what is true. NestJS: write the rules. React: give it a face. Docker: make it run anywhere. NGINX: open the door.">
-</picture>
-
-</details>
-
-<details>
-<summary><strong>From a paper notebook to a desktop app</strong></summary>
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/trip-counter-dark.svg">
-  <img src="assets/trip-counter-light.svg" width="100%" alt="Paper: see how they work today. SQLite: keep the data close. .NET: do the sums once. WPF: draw clear screens. Alerts: speak up on time.">
-</picture>
-
-</details>
-
-<details>
-<summary><strong>From a system call to a tool that works</strong></summary>
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/trip-syscall-dark.svg">
-  <img src="assets/trip-syscall-light.svg" width="100%" alt="fork: start a process. pipe: let two of them talk. signal: interrupt politely. mutex: take turns. poll: listen to everyone.">
-</picture>
-
-</details>
-
-### Starting somewhere else?
-
-Tell me where you are and where you want to go: **[message me on LinkedIn](https://www.linkedin.com/in/hassan-ettahiri/)**.
-
-<p align="center"><sub>Please mind the gap between the spec and the code.</sub></p>
+**[Come and say salam](https://www.linkedin.com/in/hassan-ettahiri/)**
