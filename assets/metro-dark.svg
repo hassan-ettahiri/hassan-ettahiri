@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 956" width="1000" height="956" role="img" aria-labelledby="t">
+<title id="t">Hassan Ettahiri drawn as a metro map: five lines, nineteen stations, one station per project</title>
+<style>
+text{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#f0f3f6}
+.n{font-size:22px;font-weight:700}.t{font-size:16px;fill:#9aa4af}.h{font-size:60px;font-weight:700;letter-spacing:-1.5px}.s{font-size:22px;fill:#9aa4af}
+.line{fill:none;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;animation:draw 1.8s cubic-bezier(.6,0,.2,1) both}
+.st{animation:show .35s ease-out both}
+.train{offset-rotate:auto;animation:ride ease-in-out infinite alternate,show .4s linear 2.4s both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@keyframes ride{0%,4%{offset-distance:0%}96%,100%{offset-distance:100%}}
+@media (prefers-reduced-motion:reduce){.line,.st{animation:none}.train{display:none}}
+</style>
+<text x="36" y="72" class="h">Hassan Ettahiri</text><text x="40" y="108" class="s">Software engineer. Change here for systems, web and desktop.</text>
+<g transform="translate(0 26)">
+<path class="line" pathLength="1" d="M90,190L534,190Q560,190 578.4,208.4L621.6,251.6Q640,270 640,296L640,554Q640,580 658.4,598.4L701.6,641.6Q720,660 746,660L870,660" stroke="#ff5a4f"/>
+<path class="line" pathLength="1" d="M100,580L354,580Q380,580 398.4,598.4L541.6,741.6Q560,760 586,760L744,760Q770,760 788.4,741.6L870,660" stroke="#3fa0ff"/>
+<path class="line" pathLength="1" d="M100,310L244,310Q270,310 288.4,328.4L321.6,361.6Q340,380 340,406L340,710" stroke="#35c376"/>
+<path class="line" pathLength="1" d="M790,190L790,534Q790,560 771.6,578.4L590,760" stroke="#ffc93c"/>
+<path class="line" pathLength="1" d="M90,440L640,440" stroke="#b184f5"/>
+<g class="st" style="animation-delay:1.10s"><circle cx="90" cy="190" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="90" y="146" text-anchor="middle" class="n">libft</text><text x="90" y="167" text-anchor="middle" class="t">C</text></g>
+<g class="st" style="animation-delay:1.16s"><circle cx="240" cy="190" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="240" y="146" text-anchor="middle" class="n">push_swap</text><text x="240" y="167" text-anchor="middle" class="t">C</text></g>
+<g class="st" style="animation-delay:1.22s"><circle cx="390" cy="190" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="390" y="146" text-anchor="middle" class="n">minitalk</text><text x="390" y="167" text-anchor="middle" class="t">C, signals</text></g>
+<g class="st" style="animation-delay:1.28s"><circle cx="545" cy="190" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="545" y="146" text-anchor="middle" class="n">Philosophers</text><text x="545" y="167" text-anchor="middle" class="t">C, threads</text></g>
+<g class="st" style="animation-delay:1.34s"><circle cx="640" cy="325" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="666" y="325" text-anchor="start" class="n">minishell</text><text x="666" y="346" text-anchor="start" class="t">C, readline</text></g>
+<g class="st" style="animation-delay:1.40s"><circle cx="640" cy="440" r="16" fill="#0d1117" stroke="#f0f3f6" stroke-width="6"/><text x="670" y="440" text-anchor="start" class="n">ft_irc</text><text x="670" y="461" text-anchor="start" class="t">C++, TCP</text></g>
+<g class="st" style="animation-delay:1.46s"><circle cx="640" cy="545" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="666" y="541" text-anchor="start" class="n">Inception</text><text x="666" y="562" text-anchor="start" class="t">Docker</text></g>
+<g class="st" style="animation-delay:1.52s"><circle cx="870" cy="660" r="16" fill="#0d1117" stroke="#f0f3f6" stroke-width="6"/><text x="884" y="608" text-anchor="middle" class="n">Nexus Campus</text><text x="884" y="629" text-anchor="middle" class="t">NestJS, React</text></g>
+<g class="st" style="animation-delay:1.58s"><circle cx="100" cy="580" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="100" y="622" text-anchor="middle" class="n">Two-way shop</text><text x="100" y="643" text-anchor="middle" class="t">PHP, own MVC</text></g>
+<g class="st" style="animation-delay:1.64s"><circle cx="340" cy="580" r="16" fill="#0d1117" stroke="#f0f3f6" stroke-width="6"/><text x="366" y="534" text-anchor="start" class="n">Online shop</text><text x="366" y="555" text-anchor="start" class="t">Laravel</text></g>
+<g class="st" style="animation-delay:1.70s"><circle cx="590" cy="760" r="16" fill="#0d1117" stroke="#f0f3f6" stroke-width="6"/><text x="590" y="810" text-anchor="middle" class="n">GraphMaster</text><text x="590" y="831" text-anchor="middle" class="t">Next.js, Prisma</text></g>
+<g class="st" style="animation-delay:1.76s"><circle cx="100" cy="310" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="100" y="352" text-anchor="middle" class="n">PDF to JSON</text><text x="100" y="373" text-anchor="middle" class="t">Python</text></g>
+<g class="st" style="animation-delay:1.82s"><circle cx="250" cy="310" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="250" y="268" text-anchor="middle" class="n">Client manager</text><text x="250" y="289" text-anchor="middle" class="t">C#, .NET 6</text></g>
+<g class="st" style="animation-delay:1.88s"><circle cx="340" cy="710" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="312" y="708" text-anchor="end" class="n">Shop till</text><text x="312" y="729" text-anchor="end" class="t">C#, WPF</text></g>
+<g class="st" style="animation-delay:1.94s"><circle cx="790" cy="190" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="818" y="190" text-anchor="start" class="n">so_long</text><text x="818" y="211" text-anchor="start" class="t">C, 2D</text></g>
+<g class="st" style="animation-delay:2.00s"><circle cx="790" cy="350" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="818" y="350" text-anchor="start" class="n">cub3D</text><text x="818" y="371" text-anchor="start" class="t">C, raycasting</text></g>
+<g class="st" style="animation-delay:2.06s"><circle cx="90" cy="440" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="90" y="482" text-anchor="middle" class="n">cpp_day</text><text x="90" y="503" text-anchor="middle" class="t">C++</text></g>
+<g class="st" style="animation-delay:2.12s"><circle cx="230" cy="440" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="230" y="482" text-anchor="middle" class="n">meteoPOO</text><text x="230" y="503" text-anchor="middle" class="t">C++, observer</text></g>
+<g class="st" style="animation-delay:2.18s"><circle cx="470" cy="440" r="10" fill="#0d1117" stroke="#f0f3f6" stroke-width="5"/><text x="470" y="482" text-anchor="middle" class="n">banque_java</text><text x="470" y="503" text-anchor="middle" class="t">Java</text></g>
+<g class="train" style="offset-path:path('M90,190L534,190Q560,190 578.4,208.4L621.6,251.6Q640,270 640,296L640,554Q640,580 658.4,598.4L701.6,641.6Q720,660 746,660L870,660');animation-duration:26s,.4s"><rect x="-27" y="-9.5" width="54" height="19" rx="8" fill="#f0f3f6" stroke="#0d1117" stroke-width="3"/><path d="M-17-2.5h7M-4-2.5h7M9-2.5h7" stroke="#ff5a4f" stroke-width="5"/></g>
+<g class="train" style="offset-path:path('M100,580L354,580Q380,580 398.4,598.4L541.6,741.6Q560,760 586,760L744,760Q770,760 788.4,741.6L870,660');animation-duration:21s,.4s"><rect x="-27" y="-9.5" width="54" height="19" rx="8" fill="#f0f3f6" stroke="#0d1117" stroke-width="3"/><path d="M-17-2.5h7M-4-2.5h7M9-2.5h7" stroke="#3fa0ff" stroke-width="5"/></g>
+<g class="train" style="offset-path:path('M100,310L244,310Q270,310 288.4,328.4L321.6,361.6Q340,380 340,406L340,710');animation-duration:17s,.4s"><rect x="-27" y="-9.5" width="54" height="19" rx="8" fill="#f0f3f6" stroke="#0d1117" stroke-width="3"/><path d="M-17-2.5h7M-4-2.5h7M9-2.5h7" stroke="#35c376" stroke-width="5"/></g>
+<g class="train" style="offset-path:path('M790,190L790,534Q790,560 771.6,578.4L590,760');animation-duration:19s,.4s"><rect x="-27" y="-9.5" width="54" height="19" rx="8" fill="#f0f3f6" stroke="#0d1117" stroke-width="3"/><path d="M-17-2.5h7M-4-2.5h7M9-2.5h7" stroke="#ffc93c" stroke-width="5"/></g>
+<g class="train" style="offset-path:path('M90,440L640,440');animation-duration:15s,.4s"><rect x="-27" y="-9.5" width="54" height="19" rx="8" fill="#f0f3f6" stroke="#0d1117" stroke-width="3"/><path d="M-17-2.5h7M-4-2.5h7M9-2.5h7" stroke="#b184f5" stroke-width="5"/></g>
+<path d="M40 850H960" stroke="#9aa4af" stroke-opacity=".35" stroke-width="2"/>
+<g><circle cx="57" cy="890" r="17" fill="#ff5a4f"/><text x="57" y="896.5" text-anchor="middle" style="font:700 19px Helvetica,Arial,sans-serif;fill:#0d1117">1</text><text x="84" y="897" class="n">Systems</text></g>
+<g><circle cx="252.39999999999998" cy="890" r="17" fill="#3fa0ff"/><text x="252.39999999999998" y="896.5" text-anchor="middle" style="font:700 19px Helvetica,Arial,sans-serif;fill:#0d1117">2</text><text x="279.4" y="897" class="n">Web</text></g>
+<g><circle cx="399" cy="890" r="17" fill="#35c376"/><text x="399" y="896.5" text-anchor="middle" style="font:700 19px Helvetica,Arial,sans-serif;fill:#0d1117">3</text><text x="426" y="897" class="n">Business</text></g>
+<g><circle cx="606.6" cy="890" r="17" fill="#ffc93c"/><text x="606.6" y="896.5" text-anchor="middle" style="font:700 19px Helvetica,Arial,sans-serif;fill:#0d1117">4</text><text x="633.6" y="897" class="n">Games</text></g>
+<g><circle cx="777.6" cy="890" r="17" fill="#b184f5"/><text x="777.6" y="896.5" text-anchor="middle" style="font:700 19px Helvetica,Arial,sans-serif;fill:#0d1117">5</text><text x="804.6" y="897" class="n">Objects</text></g>
+</g>
+</svg>
